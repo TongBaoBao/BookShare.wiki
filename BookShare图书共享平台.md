@@ -17,11 +17,22 @@
 
 ## 技术架构   
 
-### 前端Vue.js  
+### 前端架构      
 
 * `Vue.js 2`    
 * `Vue-cli `： 官方的脚手架，用来构建项目目录  
 * `Vue-Resource` ： 类似于一个Ajax库，在app.js根组件中引入，可以方便的注入子组件。子组件以this.$http调用get、post等方法  
 * `Vue-Router` ： 官方的路由工具，用来切换子组件   
 * `Vuex(待定)` ： 规范组件中数据流动，主要用于异步的http请求后数据的刷新。通过官方的vue-devtools可以无缝对接   
+
+### 后端架构   
+
+* `Node.js`  
+* `Express 4` : 搭建后端服务器 
+* `MongoDB` :  非关系型数据库，Express中提供mongoose    
+
+### 辅助工具   
+
+* `Webpack` : 实现Vue组件的打包加载，实现webpack-dev实现热加载
+* `ES6` : 采用ES2015语法
 
