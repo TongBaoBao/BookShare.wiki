@@ -28,7 +28,7 @@
 
 * `Node.js`  
 * `Express 4` : 搭建后端服务器 
-* `MongoDB` :  非关系型数据库，Express中提供mongoose操作MongoDB,十分方便    
+* `MongoDB` :  非关系型数据库，Express中提供`mongoose`操作MongoDB,十分方便    
 
 ### 辅助工具   
 
@@ -36,5 +36,5 @@
 * `ES6` : 采用ES2015语法
 
 ### 技术思路  
-> `Vue-Router`实现SPA应用，实现路由切换
+> `Vue-Router`实现SPA应用，实现路由切换     
 > `Node`服务器无需考虑页面切换问题，前后端几乎完全解耦，后端只需提供restful数据接口，和数据存取格式   
