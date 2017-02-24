@@ -1,7 +1,7 @@
 ## 概述    
 > 图书共享平台，实现图书的信息共享发布，图书的读书心得交流，以及书友的平台在线交流    
 
-> Vue2 + Node.js + MongoDB   
+> Vue2 + Node.js + MongoDB  实现一个SPA应用
 
 ## 想要完成的功能     
 
@@ -19,9 +19,9 @@
 
 ### 前端Vue.js  
 
-* Vue.js 2  
-* Vue-cli
-* Vue-Resource
-* Vue-Router
-* Vuex(待定)
+* Vue.js 2    
+* Vue-cli ： 官方的脚手架，用来构建项目目录  
+* Vue-Resource ： 类似于一个Ajax库，在app.js根组件中引入，可以方便的注入子组件。子组件以this.$http调用get、post等方法  
+* Vue-Router ： 官方的路由工具，用来切换子组件   
+* Vuex(待定) ： 规范组件中数据流动，主要用于异步的http请求后数据的刷新。通过官方的vue-devtools可以无缝对接   
 
