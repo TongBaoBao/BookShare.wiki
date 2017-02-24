@@ -19,7 +19,7 @@
 
 ### 前端Vue.js  
 
-* Vue.js 2    
+* `Vue.js 2`    
 * Vue-cli ： 官方的脚手架，用来构建项目目录  
 * Vue-Resource ： 类似于一个Ajax库，在app.js根组件中引入，可以方便的注入子组件。子组件以this.$http调用get、post等方法  
 * Vue-Router ： 官方的路由工具，用来切换子组件   
