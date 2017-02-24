@@ -19,7 +19,7 @@
 
 ### 前端Vue.js  
 
-* Vue2 
+* Vue.js 2  
 * Vue-cli
 * Vue-Resource
 * Vue-Router
