@@ -17,4 +17,11 @@
 
 ## 技术架构   
 
+### 前端Vue.js  
+
+* Vue2 
+* Vue-cli
+* Vue-Resource
+* Vue-Router
+* Vuex(待定)
 
